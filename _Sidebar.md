@@ -1,4 +1,4 @@
-## Homepage
+## Meta
 [Home](https://github.com/ry0id/voided.pw-source/wiki)
 
 ───────────────────────
